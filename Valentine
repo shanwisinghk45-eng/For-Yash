@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Yash ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(#ffe6ee, #fff);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      text-align: center;
+      padding: 90px 20px;
+      color: #4d0026;
+    }
+    h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 520px;
+      margin: auto;
+    }
+    button {
+      font-size: 18px;
+      padding: 14px 30px;
+      margin: 20px 10px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #ff4d88;
+      color: white;
+      box-shadow: 0 8px 20px rgba(255,77,136,0.3);
+    }
+    .no {
+      background: #ddd;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Hey Yash ❤️</h1>
+
+  <p>
+    I don’t know when it happened,<br>
+    but somewhere between our talks,<br>
+    your laughter, and the way you make me feel safe…<br><br>
+
+    you became my favorite thought of the day.<br><br>
+
+    With you, even ordinary moments feel special.<br>
+    With you, my heart feels calm, warm, and home 💕
+  </p>
+
+  <h2 style="margin-top:40px;">So here’s my heart asking…</h2>
+
+  <h2>Will you be my Valentine? 🌹</h2>
+
+  <button class="yes" onclick="yes()">Yes ❤️</button>
+  <button class="no" id="no">No</button>
+
+  <script>
+    function yes() {
+      document.body.innerHTML = `
+        <h1>Thank you, my love 💖</h1>
+        <p>
+          I promise to choose you,<br>
+          support you,<br>
+          and care for you — not just today,<br>
+          but every day ❤️<br><br>
+
+          Happy Valentine’s Day, Yash 🌹
+        </p>
+      `;
+    }
+    document.getElementById("no").onmouseover = function () {
+      this.style.position = "absolute";
+      this.style.left = Math.random() * 70 + "%";
+      this.style.top = Math.random() * 70 + "%";
+    };
+  </script>
+</body>
+</html>
